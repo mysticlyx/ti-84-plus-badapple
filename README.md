@@ -14,3 +14,5 @@ this will create 1-4 .asm files
 4th run build.py
 
 this was made with the help of ai, i am not a coder.
+
+credit to https://github.com/fb39ca4/badapple-ti84 made the original project for ti-84-plus se and i just made it work for ti-84-plus non se
