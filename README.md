@@ -16,3 +16,4 @@ this will create 1-4 .asm files
 this was made with the help of ai, i am not a coder.
 
 credit to https://github.com/fb39ca4/badapple-ti84 made the original project for ti-84-plus se and i just made it work for ti-84-plus non se
+also works with ti83 plus since they are basically the same just depends on if it can fit
